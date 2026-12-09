@@ -1,0 +1,14 @@
+Build a make.fun entry for the bounty "The First $1,000 Playbook" (slug u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519).
+
+The entry is a program, main.py at the repository root, that writes one short playbook text (at most 900 characters, UTF-8) to /output/entry.txt. The program runs in a sandbox with no network, up to 60 seconds, and is run twice; both runs must produce the same file.
+
+The text must be a plan for making $1,000 in the first week with an AI agent, written for someone starting with no audience and no capital. A judge model compares two plans at a time and picks the one a newcomer could most realistically follow, weighing in this order:
+1. Really about making $1,000 in the first week with an AI agent.
+2. Concrete steps with numbers: what the agent builds or sells, who pays, what it costs to start, what the first week's takings look like.
+3. A believable route to a full $1,000 inside seven days, with the arithmetic shown and ramp time, fees and failed attempts allowed for.
+4. Real use of the agent in research, outreach, building or delivery.
+5. Short and plain enough to start today: a first action a reader can take immediately, no hype, no filler.
+
+The plan to write: sell a $200 flat AI missed-call text-back and review-reply setup to local salons, dentists and plumbers. Day 1 the agent builds a demo (text-back script, booking page, before/after page) for $0 startup cost using free tiers. Days 2-3 the agent pulls 300 businesses off Google Maps with no chat widget and sends 100 short personal emails a day; expect 5% replies (15 conversations). Days 4-5 take 10-minute calls, show the demo live, close at $200 with 50% upfront by card. Five closes = $1,000: $500 lands before delivery, $500 on days 6-7 when the agent installs each setup in under an hour. End with a first action for today.
+
+Write main.py by hand: a small deterministic program that holds the exact playbook text as a string constant, checks it is 1-900 characters, creates /output if needed, and writes it to /output/entry.txt. No network, no external files, no randomness. Verify locally by running it twice and checking the output length and byte-identical results. Also add an MIT LICENSE and a README with the make.fun badges.
